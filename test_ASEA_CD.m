@@ -1,7 +1,7 @@
 clc;clear;close all;
 %Code Author:Tongfei Liu
 %Date:Decmber 6, 2020
-%Please Cite the paper that the title is "Novel Automatic Approach for Land Cover ChangeDetection by Using VHR Remote Sensing Images"(submitted to IEEE TGRS) if this code is helpful to you
+%Please Cite the paper that the title is "Novel Automatic Approach for Land Cover ChangeDetection by Using VHR Remote Sensing Images"(submitted to IEEE GRSL) if this code is helpful to you
 
 %Load bitemporal images with 3-nchannel
 img1=imread('pre.tif');
